@@ -19,3 +19,17 @@ int main(){
 }
 
 //Do not modify source code above this line
+
+void shuffle(int &a, int &b, int &c, int &d) {
+
+    int* ptr[] = {&a, &b, &c, &d};
+    
+
+    for (int i = 0; i < 10; i++) {
+        int idx1 = rand() % 4; 
+        int idx2 = rand() % 4; 
+        int temp = *ptr[idx1];
+        *ptr[idx1] = *ptr[idx2];
+        *ptr[idx2] = temp;
+    }
+}
